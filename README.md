@@ -47,7 +47,7 @@
   - Cloud Practitioner
   - Solutions Architect - Associate
   - Developer - Associate
-  - SysOps AdminiStrator - Associate
+  - SysOps Administrator - Associate
 
 ### その他
 
