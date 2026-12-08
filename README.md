@@ -16,7 +16,9 @@
 - コンテナ
   - AWS ECS(Fargate) / Docker / ECR
 - CICD
-  - CodePipeline / CodeBuild
+  - CodePipeline / CodeBuild / GitHub Actions
+- 開発基盤
+  - GitHub Enterprise（Server / Cloud）の管理
 - IaC
   - AWS CDK / CloudFormation / ecspresso
 - 監視
@@ -25,6 +27,8 @@
   - Aurora MySQL / DynamoDB
 - NW
   - VPC / Route53 / ALB
+- 認証
+  - Cognito
 - その他
   - AWS(EC2, Lambda, S3, API Gateway)
   - blastengine（メール配信）
@@ -38,7 +42,7 @@
 
 ### 業務外で触れたことがある、少しだけ分かる
 
-- EKS / GitHub Actions /Terraform
+- EKS / Terraform
 - WordPress / AppSheet
 
 ### 資格
@@ -47,7 +51,7 @@
   - Cloud Practitioner
   - Solutions Architect - Associate
   - Developer - Associate
-  - SysOps AdminiStrator - Associate
+  - SysOps Administrator - Associate
 
 ### その他
 
@@ -61,6 +65,13 @@
 - [SaaSのSRE（2022/10 - 現在）](/detail/Vitae/2022-2024.md)
 
 [Vitae.md](/detail/Vitae.md)
+
+### 社内表彰
+
+|Date    |表彰                                      |選出規模             |
+|--------|------------------------------------------|---------------------|
+|2024/10 |年間敢闘賞（グループ会社を含む全社表彰）  |約650名中30名が受賞  |
+|2026/08 |MVV年間表彰                               |約120名中7名が受賞   |
 
 ## 強み・他者から評価されるポイント
 
