@@ -16,7 +16,9 @@
 - コンテナ
   - AWS ECS(Fargate) / Docker / ECR
 - CICD
-  - CodePipeline / CodeBuild
+  - CodePipeline / CodeBuild / GitHub Actions
+- 開発基盤
+  - GitHub Enterprise（Server / Cloud）の管理
 - IaC
   - AWS CDK / CloudFormation / ecspresso
 - 監視
@@ -25,6 +27,8 @@
   - Aurora MySQL / DynamoDB
 - NW
   - VPC / Route53 / ALB
+- 認証
+  - Cognito
 - その他
   - AWS(EC2, Lambda, S3, API Gateway)
   - blastengine（メール配信）
@@ -38,7 +42,7 @@
 
 ### 業務外で触れたことがある、少しだけ分かる
 
-- EKS / GitHub Actions /Terraform
+- EKS / Terraform
 - WordPress / AppSheet
 
 ### 資格
